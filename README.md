@@ -11,7 +11,9 @@ A **JupyterHub-based Docker image** with a pre-configured **Python environment**
 
 ## 📦 Overview
 
-This repository outlines two separate docker images ( image-cellprofiler and image-qupath )  configuration and Jupyter proxy integration used to support image analysis tools.
+This repository provides configurations for two separate Docker images, **[image-cellprofiler](images/image-cellprofiler/)** and **[image-qupath](images/image-qupath/)**, along with their Jupyter proxy integration to support image analysis tools.
+
+Each image is maintained in its own subdirectory under **[images](images/)**. Click on the image name to explore its respective Docker configuration and related files.
 
 The base image we used here is based on the **University of Münster JupyterHub.nrw** [instance](https://www.jupyterhub.nrw). However, we are planning to build a separate, standalone base image to ensure accessibility and compatibility with various JupyterHub instances.
 
@@ -48,6 +50,23 @@ This setup enables support for **GUI-based applications** within the Jupyter not
 - [OMERO](https://www.openmicroscopy.org/omero/)
 
 ---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
